@@ -92,7 +92,8 @@
           "type": "logo",
           "settings": {
             "logo_position": "always",
-            "logo_width": 90,
+            "logo": "shopify://shop_images/Team_Nail_Supply_Website_Large_9ce96cfc-bb0a-4854-a85c-82500b601509.png",
+            "logo_width": 300,
             "logo_width_fixed": 100,
             "logo_text": "team nail supply",
             "logo_font_size": 20,
@@ -241,6 +242,9 @@
         "17d07384-5d16-48bc-965d-3ca749ba36c2",
         "e2c65717-91b6-48d4-b66c-dc530297d863",
         "ed1a2503-8d84-4fca-a8de-bd026dad9703"
+      ],
+      "custom_css": [
+        ".header__heading-logo {transform: none !important; width: auto !important; max-width: 100%; max-height: 100px; object-fit: contain;}"
       ],
       "settings": {
         "container": "1770",
